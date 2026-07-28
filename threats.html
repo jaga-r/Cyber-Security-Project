@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Threats — CyberShield</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">&#x1F6E1; Cyber<span>Shield</span></div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="threats.html" class="active">Threats</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="quiz.html">Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="page-header">
+    <h1>&#x26A0;&#xFE0F; Common Cyber Threats</h1>
+    <p>Understanding attack vectors is the foundation of effective defence.</p>
+  </div>
+
+  <main>
+    <!-- CRITICAL -->
+    <p class="section-title">Critical Severity</p>
+    <p class="section-sub">These attacks can cause catastrophic, irreversible damage to individuals and organisations.</p>
+    <div class="grid">
+
+      <div class="card">
+        <span class="badge-sev sev-critical">Critical</span>
+        <div class="card-icon">&#x1F480;</div>
+        <h3>Ransomware</h3>
+        <p>Malicious software encrypts your files and demands payment for the decryption key. Attackers often exfiltrate data before encrypting it for double extortion.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-critical">Critical</span>
+        <div class="card-icon">&#x1F41B;</div>
+        <h3>Zero-Day Exploits</h3>
+        <p>Attacks targeting unknown or unpatched software vulnerabilities. Because no fix exists at the time of attack, they are extremely dangerous.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-critical">Critical</span>
+        <div class="card-icon">&#x1F578;&#xFE0F;</div>
+        <h3>Advanced Persistent Threats (APT)</h3>
+        <p>Long-term, stealthy intrusions by well-resourced groups — often nation-state actors — targeting high-value organisations for espionage or sabotage.</p>
+      </div>
+
+    </div>
+
+    <br>
+
+    <!-- HIGH -->
+    <p class="section-title">High Severity</p>
+    <p class="section-sub">Widespread and frequently successful attacks that cause significant harm.</p>
+    <div class="grid">
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F3A3;</div>
+        <h3>Phishing</h3>
+        <p>Deceptive emails, texts, or websites trick users into revealing credentials or installing malware. Spear phishing targets specific individuals with personalised lures.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F464;</div>
+        <h3>Social Engineering</h3>
+        <p>Psychological manipulation that exploits human trust — such as pretexting, baiting, or vishing — to bypass technical controls entirely.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F4A5;</div>
+        <h3>DDoS Attacks</h3>
+        <p>Distributed Denial of Service floods a target with traffic from thousands of compromised machines, taking services offline and costing businesses thousands per minute.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F510;</div>
+        <h3>Man-in-the-Middle (MitM)</h3>
+        <p>An attacker secretly intercepts and potentially alters communications between two parties, often on unsecured public Wi-Fi networks.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F5C4;&#xFE0F;</div>
+        <h3>SQL Injection</h3>
+        <p>Malicious SQL code inserted into input fields manipulates a backend database, potentially exposing, modifying, or deleting all stored data.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-high">High</span>
+        <div class="card-icon">&#x1F511;</div>
+        <h3>Credential Stuffing</h3>
+        <p>Attackers use leaked username/password pairs from other breaches to automatically try logins across many services, exploiting password reuse.</p>
+      </div>
+
+    </div>
+
+    <br>
+
+    <!-- MEDIUM -->
+    <p class="section-title">Medium Severity</p>
+    <p class="section-sub">Less immediately destructive but often serve as entry points for larger attacks.</p>
+    <div class="grid">
+
+      <div class="card">
+        <span class="badge-sev sev-medium">Medium</span>
+        <div class="card-icon">&#x1F4E6;</div>
+        <h3>Malware &amp; Spyware</h3>
+        <p>General-purpose malicious software that steals data, logs keystrokes, or turns machines into bots — often delivered via infected downloads or USB drives.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-medium">Medium</span>
+        <div class="card-icon">&#x1F4F6;</div>
+        <h3>Rogue Wi-Fi Hotspots</h3>
+        <p>Fake access points with legitimate-sounding names intercept traffic from unsuspecting users, harvesting credentials and session tokens.</p>
+      </div>
+
+      <div class="card">
+        <span class="badge-sev sev-medium">Medium</span>
+        <div class="card-icon">&#x1F9F2;</div>
+        <h3>Drive-by Downloads</h3>
+        <p>Visiting a compromised or malicious website automatically installs malware without any user interaction beyond the page load.</p>
+      </div>
+
+    </div>
+
+    <br>
+    <!-- CTA -->
+    <div style="text-align:center; margin-top:2rem;">
+      <a href="tools.html" class="btn btn-primary">Explore Defence Tools &rarr;</a>
+    </div>
+  </main>
+</div>
+
+<footer>
+  &copy; 2025 CyberShield &mdash; Cybersecurity Awareness Platform &mdash; Educational use only
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

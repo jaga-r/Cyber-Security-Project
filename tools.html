@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tools — CyberShield</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">&#x1F6E1; Cyber<span>Shield</span></div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="threats.html">Threats</a></li>
+    <li><a href="tools.html" class="active">Tools</a></li>
+    <li><a href="quiz.html">Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="page-header">
+    <h1>&#x1F6E0;&#xFE0F; Security Tools &amp; Checklist</h1>
+    <p>Essential tools used by defenders — and a personal hardening checklist you can track.</p>
+  </div>
+
+  <main>
+    <!-- TOOLS TABLE -->
+    <p class="section-title">Essential Security Tools</p>
+    <p class="section-sub">Industry-standard tools used by security professionals, categorised by function.</p>
+
+    <div class="tbl-wrap">
+      <table class="tool-table">
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Category</th>
+            <th>Purpose</th>
+            <th>Platform</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Wireshark</strong></td>
+            <td><span class="tag">Network Analysis</span></td>
+            <td>Capture and inspect network packets in real time</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Nmap</strong></td>
+            <td><span class="tag">Reconnaissance</span></td>
+            <td>Port scanning and network topology discovery</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Metasploit</strong></td>
+            <td><span class="tag">Pen Testing</span></td>
+            <td>Penetration testing framework with exploit modules</td>
+            <td>Linux / Mac</td>
+          </tr>
+          <tr>
+            <td><strong>Burp Suite</strong></td>
+            <td><span class="tag">Web Security</span></td>
+            <td>Intercept and analyse HTTP traffic; find web app vulnerabilities</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Snort</strong></td>
+            <td><span class="tag">IDS/IPS</span></td>
+            <td>Open-source intrusion detection and prevention</td>
+            <td>Linux / Win</td>
+          </tr>
+          <tr>
+            <td><strong>OpenVAS</strong></td>
+            <td><span class="tag">Vulnerability Scan</span></td>
+            <td>Comprehensive vulnerability scanning of hosts and services</td>
+            <td>Linux</td>
+          </tr>
+          <tr>
+            <td><strong>ClamAV</strong></td>
+            <td><span class="tag">Antivirus</span></td>
+            <td>Open-source antivirus engine for detecting malware</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>OSSEC</strong></td>
+            <td><span class="tag">HIDS</span></td>
+            <td>Host-based intrusion detection: log analysis, integrity checking</td>
+            <td>Linux / Mac / Win</td>
+          </tr>
+          <tr>
+            <td><strong>KeePass</strong></td>
+            <td><span class="tag">Password Mgmt</span></td>
+            <td>Offline password manager with strong AES encryption</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Tor Browser</strong></td>
+            <td><span class="tag">Anonymity</span></td>
+            <td>Route traffic through the Tor network to protect browsing privacy</td>
+            <td>Win / Mac / Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Kali Linux</strong></td>
+            <td><span class="tag">OS / Toolkit</span></td>
+            <td>Dedicated security distro with 600+ pre-installed tools</td>
+            <td>Linux</td>
+          </tr>
+          <tr>
+            <td><strong>Have I Been Pwned</strong></td>
+            <td><span class="tag">OSINT</span></td>
+            <td>Check if your email/password appeared in known data breaches</td>
+            <td>Web</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <br><br>
+
+    <!-- PERSONAL HARDENING CHECKLIST -->
+    <p class="section-title">Personal Security Hardening Checklist</p>
+    <p class="section-sub">Tick off each item to track your own security posture. Progress is saved in your browser.</p>
+
+    <div class="card" style="padding:0; overflow:hidden;">
+      <ul class="checklist" id="checklist">
+        <li data-id="c1"><input type="checkbox" id="c1"> <label class="item-text" for="c1">Use a unique, strong password for every account (12+ chars, mixed case, symbols)</label></li>
+        <li data-id="c2"><input type="checkbox" id="c2"> <label class="item-text" for="c2">Enable two-factor authentication (2FA / MFA) on all critical accounts</label></li>
+        <li data-id="c3"><input type="checkbox" id="c3"> <label class="item-text" for="c3">Install a reputable password manager and stop reusing passwords</label></li>
+        <li data-id="c4"><input type="checkbox" id="c4"> <label class="item-text" for="c4">Keep your operating system and all apps fully up to date</label></li>
+        <li data-id="c5"><input type="checkbox" id="c5"> <label class="item-text" for="c5">Use a VPN on public Wi-Fi networks</label></li>
+        <li data-id="c6"><input type="checkbox" id="c6"> <label class="item-text" for="c6">Enable full-disk encryption on your laptop and mobile device</label></li>
+        <li data-id="c7"><input type="checkbox" id="c7"> <label class="item-text" for="c7">Regularly back up important data (3-2-1 rule: 3 copies, 2 media, 1 offsite)</label></li>
+        <li data-id="c8"><input type="checkbox" id="c8"> <label class="item-text" for="c8">Review app permissions and revoke unnecessary access</label></li>
+        <li data-id="c9"><input type="checkbox" id="c9"> <label class="item-text" for="c9">Check email on HaveIBeenPwned — change any compromised passwords immediately</label></li>
+        <li data-id="c10"><input type="checkbox" id="c10"><label class="item-text" for="c10">Be sceptical of unsolicited emails, calls, or texts — verify before clicking or sharing</label></li>
+        <li data-id="c11"><input type="checkbox" id="c11"><label class="item-text" for="c11">Lock your screen whenever you step away from your device</label></li>
+        <li data-id="c12"><input type="checkbox" id="c12"><label class="item-text" for="c12">Disable Bluetooth and Wi-Fi when not in use in public spaces</label></li>
+      </ul>
+    </div>
+
+    <p id="checklist-progress" style="color:var(--muted); font-size:.85rem; margin-top:.8rem; text-align:right;"></p>
+
+    <br>
+    <div style="text-align:center; margin-top:1rem;">
+      <a href="quiz.html" class="btn btn-primary">Test Your Knowledge &rarr;</a>
+    </div>
+  </main>
+</div>
+
+<footer>
+  &copy; 2025 CyberShield &mdash; Cybersecurity Awareness Platform &mdash; Educational use only
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
